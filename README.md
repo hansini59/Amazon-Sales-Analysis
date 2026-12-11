@@ -75,8 +75,10 @@ The dataset contains Amazon sales information with the following fields:
 ## Project Objective
 To transform raw sales data into meaningful visual insights and understand sales trends, customer behavior, regional performance, and product profitability.
 
-## Dashboard Preview
-The dashboard screenshot is available in the Screenshots folder.
+## Project Output 
+<img width="1920" height="1080" alt="Screenshot (563)" src="https://github.com/user-attachments/assets/a3ef0fa9-4938-4a6c-8c6b-29845c3b3df8" />
+<img width="1920" height="1080" alt="Screenshot (564)" src="https://github.com/user-attachments/assets/42a98d1b-cdb4-4c60-99ed-91fe6c4102bd" />
+
 
 ## Project Status
 Completed – Power BI Sales Analysis Dashboard.
